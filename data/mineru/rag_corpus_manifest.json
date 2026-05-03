@@ -1,0 +1,163 @@
+[
+  {
+    "paper_id": "ARCMEMO-Abstract_Reasoning_Composition_with_Lifelong_LLM_Memory",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\ARCMEMO-Abstract_Reasoning_Composition_with_Lifelong_LLM_Memory\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\ARCMEMO-Abstract_Reasoning_Composition_with_Lifelong_LLM_Memory.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "BufferOfThoughts-Thought-Augmented_Reasoning_with_LLM",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\BufferOfThoughts-Thought-Augmented_Reasoning_with_LLM\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\BufferOfThoughts-Thought-Augmented_Reasoning_with_LLM.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "E-Mem-Multi-Agent_Based_Episodic_Context_Reconstruction_for_LLM_Agent_Memory",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\E-Mem-Multi-Agent_Based_Episodic_Context_Reconstruction_for_LLM_Agent_Memory\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\E-Mem-Multi-Agent_Based_Episodic_Context_Reconstruction_for_LLM_Agent_Memory.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Evo-Memory-Benchmarking_LLM_Agent_Test-time_Learning_with_Self-Evolving_Memory",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Evo-Memory-Benchmarking_LLM_Agent_Test-time_Learning_with_Self-Evolving_Memory\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Evo-Memory-Benchmarking_LLM_Agent_Test-time_Learning_with_Self-Evolving_Memory.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "EVOLVE-MEM-A_Self-Adaptive_Hierarchical_Memory_Architecture_for_Next-Generation_Agentic_AI",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\EVOLVE-MEM-A_Self-Adaptive_Hierarchical_Memory_Architecture_for_Next-Generation_Agentic_AI\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\EVOLVE-MEM-A_Self-Adaptive_Hierarchical_Memory_Architecture_for_Next-Generation_Agentic_AI.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "From_Experience_to_Strategy-Empowering_LLM_Agents_with_Trainable_Graph_Theory",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\From_Experience_to_Strategy-Empowering_LLM_Agents_with_Trainable_Graph_Theory\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\From_Experience_to_Strategy-Empowering_LLM_Agents_with_Trainable_Graph_Theory.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "From_Storage_to_Experience-A_Survey_on_the_Evolution_of_LLM_Agent_Memory_Mechanisms",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\From_Storage_to_Experience-A_Survey_on_the_Evolution_of_LLM_Agent_Memory_Mechanisms\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\From_Storage_to_Experience-A_Survey_on_the_Evolution_of_LLM_Agent_Memory_Mechanisms.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "G-Memory-Tracing_Hierarchical_Memory_for_Multi-Agent_Systems",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\G-Memory-Tracing_Hierarchical_Memory_for_Multi-Agent_Systems\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\G-Memory-Tracing_Hierarchical_Memory_for_Multi-Agent_Systems.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "HIMEM-Hierarchical_Long-Term_Memory_For_LLM_Long-Horizon_Agents",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\HIMEM-Hierarchical_Long-Term_Memory_For_LLM_Long-Horizon_Agents\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\HIMEM-Hierarchical_Long-Term_Memory_For_LLM_Long-Horizon_Agents.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "HiMem_Hierarchical_Long-Term_Memory_for_LLM_Long-Horizon_Agents",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\HiMem_Hierarchical_Long-Term_Memory_for_LLM_Long-Horizon_Agents\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\HiMem_Hierarchical_Long-Term_Memory_for_LLM_Long-Horizon_Agents.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Lifelong_Learning_of_LLM-based_Agents-A_Roadmap",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Lifelong_Learning_of_LLM-based_Agents-A_Roadmap\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Lifelong_Learning_of_LLM-based_Agents-A_Roadmap.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "MemEvolve-Meta-Evolution_of_Agent_Memory_Systems",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\MemEvolve-Meta-Evolution_of_Agent_Memory_Systems\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\MemEvolve-Meta-Evolution_of_Agent_Memory_Systems.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "MemLLM-Finetuning_LLMs_to_User_Explicit_Read-Write_Memory",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\MemLLM-Finetuning_LLMs_to_User_Explicit_Read-Write_Memory\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\MemLLM-Finetuning_LLMs_to_User_Explicit_Read-Write_Memory.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Memoria-A_Scalable_Agentic_Memory_Framework_for_Personalized_Conversational_AI",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Memoria-A_Scalable_Agentic_Memory_Framework_for_Personalized_Conversational_AI\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Memoria-A_Scalable_Agentic_Memory_Framework_for_Personalized_Conversational_AI.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Memory_in_Large_Language_Models-Mechanisms_Evaluation_and_Evolution",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Memory_in_Large_Language_Models-Mechanisms_Evaluation_and_Evolution\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Memory_in_Large_Language_Models-Mechanisms_Evaluation_and_Evolution.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Memory_OS_of_AI_Agent",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Memory_OS_of_AI_Agent\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Memory_OS_of_AI_Agent.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "MemVerse-Multimodal_Memory_for_Lifelong_Learning_Agents",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\MemVerse-Multimodal_Memory_for_Lifelong_Learning_Agents\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\MemVerse-Multimodal_Memory_for_Lifelong_Learning_Agents.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Meta-Policy_Reflexion-Reusable_Reflective_Memory_and_Rule_Admissibility_for_Resource-Efficient_LLM_Agents",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Meta-Policy_Reflexion-Reusable_Reflective_Memory_and_Rule_Admissibility_for_Resource-Efficient_LLM_Agents\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Meta-Policy_Reflexion-Reusable_Reflective_Memory_and_Rule_Admissibility_for_Resource-Efficient_LLM_Agents.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "MIRIX-Multi-Agent_Memory_System_for_LLM-Based_Agents",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\MIRIX-Multi-Agent_Memory_System_for_LLM-Based_Agents\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\MIRIX-Multi-Agent_Memory_System_for_LLM-Based_Agents.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Reflexion-language-agents-with-verbal-reinforcement-learning",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Reflexion-language-agents-with-verbal-reinforcement-learning\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Reflexion-language-agents-with-verbal-reinforcement-learning.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "SAGE-Self-evolving_Agents_with_Reflective_and_Memory-augmented_Abilities",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\SAGE-Self-evolving_Agents_with_Reflective_and_Memory-augmented_Abilities\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\SAGE-Self-evolving_Agents_with_Reflective_and_Memory-augmented_Abilities.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "SELF-REFINE_-_Iterative_Refinement_with_Self-Feedback",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\SELF-REFINE_-_Iterative_Refinement_with_Self-Feedback\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\SELF-REFINE_-_Iterative_Refinement_with_Self-Feedback.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  },
+  {
+    "paper_id": "Think_in_Memory-Recalling_and_Post-thinkinig_Enable_LLMs_with_Long-Term_Memory",
+    "source_full_md": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru_output\\Think_in_Memory-Recalling_and_Post-thinkinig_Enable_LLMs_with_Long-Term_Memory\\extracted\\full.md",
+    "target_markdown": "D:\\PaperRagAssistant\\paper-rag-assistant\\data\\mineru\\Think_in_Memory-Recalling_and_Post-thinkinig_Enable_LLMs_with_Long-Term_Memory.md",
+    "status": "copied",
+    "timestamp": "2026-05-03T14:52:25+00:00"
+  }
+]

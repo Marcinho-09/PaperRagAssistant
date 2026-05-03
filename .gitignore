@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+vectorstore/*
+!vectorstore/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Local raw PDFs and full MinerU extraction outputs are not committed.
+# Commit only cleaned RAG-ready examples under data/mineru/.
+data/mineru_output/*
+!data/mineru_output/.gitkeep
+data/paper/*.pdf
+
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "paper_metadata",
+    "memory_profile",
+    "memory_evolution_mechanism",
+    "memory_usage_in_system",
+    "target_problems_and_benefits",
+    "evaluation_and_effects",
+    "risks_and_limitations",
+    "evidence_snippets"
+  ],
+  "properties": {
+    "paper_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "paper_id",
+        "paper_title",
+        "paper_domain",
+        "venue_or_source",
+        "year_if_available",
+        "memory_relevance",
+        "notes"
+      ],
+      "properties": {
+        "paper_id": { "type": "string" },
+        "paper_title": { "type": "string" },
+        "paper_domain": { "type": "string" },
+        "venue_or_source": { "type": "string" },
+        "year_if_available": { "type": "string" },
+        "memory_relevance": {
+          "type": "string",
+          "enum": ["central", "supporting", "peripheral", "none", "unknown"]
+        },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "memory_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "memory_type",
+        "memory_scope",
+        "memory_storage_location",
+        "memory_representation",
+        "memory_unit",
+        "memory_lifetime",
+        "static_or_dynamic",
+        "notes"
+      ],
+      "properties": {
+        "memory_type": { "type": "array", "items": { "type": "string" } },
+        "memory_scope": { "type": "array", "items": { "type": "string" } },
+        "memory_storage_location": { "type": "array", "items": { "type": "string" } },
+        "memory_representation": { "type": "array", "items": { "type": "string" } },
+        "memory_unit": { "type": "array", "items": { "type": "string" } },
+        "memory_lifetime": { "type": "string" },
+        "static_or_dynamic": {
+          "type": "string",
+          "enum": ["static", "dynamic", "hybrid", "unspecified"]
+        },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "memory_evolution_mechanism": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evolution_trigger",
+        "evolution_operation",
+        "update_policy",
+        "memory_selection_rule",
+        "forgetting_or_pruning_strategy",
+        "is_dynamically_updated",
+        "temporal_aspect",
+        "notes"
+      ],
+      "properties": {
+        "evolution_trigger": { "type": "array", "items": { "type": "string" } },
+        "evolution_operation": { "type": "array", "items": { "type": "string" } },
+        "update_policy": { "type": "string" },
+        "memory_selection_rule": { "type": "string" },
+        "forgetting_or_pruning_strategy": { "type": "string" },
+        "is_dynamically_updated": { "type": "boolean" },
+        "temporal_aspect": { "type": "string" },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "memory_usage_in_system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "used_in_planning",
+        "used_in_tool_use",
+        "used_in_response_generation",
+        "used_in_reflection",
+        "used_in_multi_agent_coordination",
+        "usage_summary",
+        "notes"
+      ],
+      "properties": {
+        "used_in_planning": { "type": "boolean" },
+        "used_in_tool_use": { "type": "boolean" },
+        "used_in_response_generation": { "type": "boolean" },
+        "used_in_reflection": { "type": "boolean" },
+        "used_in_multi_agent_coordination": { "type": "boolean" },
+        "usage_summary": { "type": "string" },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "target_problems_and_benefits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target_problems",
+        "intended_benefits",
+        "supported_task_types",
+        "claimed_novelty",
+        "notes"
+      ],
+      "properties": {
+        "target_problems": { "type": "array", "items": { "type": "string" } },
+        "intended_benefits": { "type": "array", "items": { "type": "string" } },
+        "supported_task_types": { "type": "array", "items": { "type": "string" } },
+        "claimed_novelty": { "type": "string" },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "evaluation_and_effects": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evaluation_tasks",
+        "metrics",
+        "baselines",
+        "reported_effects",
+        "ablation_or_analysis",
+        "notes"
+      ],
+      "properties": {
+        "evaluation_tasks": { "type": "array", "items": { "type": "string" } },
+        "metrics": { "type": "array", "items": { "type": "string" } },
+        "baselines": { "type": "array", "items": { "type": "string" } },
+        "reported_effects": { "type": "array", "items": { "type": "string" } },
+        "ablation_or_analysis": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "risks_and_limitations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "limitations",
+        "failure_modes",
+        "scalability_concerns",
+        "safety_or_privacy_concerns",
+        "notes"
+      ],
+      "properties": {
+        "limitations": { "type": "array", "items": { "type": "string" } },
+        "failure_modes": { "type": "array", "items": { "type": "string" } },
+        "scalability_concerns": { "type": "array", "items": { "type": "string" } },
+        "safety_or_privacy_concerns": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "evidence_snippets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/evidence_snippet" }
+    }
+  },
+  "$defs": {
+    "evidence_snippet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "source_locator",
+        "snippet",
+        "supports_fields",
+        "confidence"
+      ],
+      "properties": {
+        "evidence_id": { "type": "string" },
+        "source_locator": { "type": "string" },
+        "snippet": { "type": "string" },
+        "supports_fields": { "type": "array", "items": { "type": "string" } },
+        "confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        }
+      }
+    }
+  }
+}
